@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio | Nama Anda</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=VT323&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <canvas id="matrix"></canvas>
+    <div id="code-layer">
+        <div class="glitch-wrap">
+            <pre class="glitch" id="glitchText"></pre>
+            <pre class="syntax" id="syntaxText"></pre>
+        </div>
+    </div>
+
+
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <div class="profil">
+                <div class="logo">
+                    <a href="index.html#hero">
+                        <img src="image/gue.jpeg" alt="hero">
+                    </a>
+                </div>
+                <div class="nama">
+                    <a href="#"><span>Annisa Anindya</span> Rachma</a>
+                </div>
+            </div>
+            <div class="list-darkmode-menu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="portofolio.html" class="active">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <i class="fa fa-check"></i>
+                <label class="mode">
+                    <input type="checkbox" id="darkModeButton" checked />
+                    <i class="fa-solid fa-sun"></i>
+                    <i class="fa-solid fa-moon"></i>
+                </label>
+                <input type="checkbox" id="menu-toggle"/>
+                <label for="menu-toggle" class="hamburger">
+                    <div class="bar"></div>
+                </label>
+            </div>
+        </nav>
+    </header>
+    <div class="green-divider"></div> 
+    
+    <!-- Projects -->
+    <section id="projects" class="spawn-zone">
+        <div class="button">
+            <h2>Portofolio</h2>
+        </div>
+        <div class="cards">
+            <div class="card">
+                <h3>DIGITAL PAINTING</h3>
+                <div class="title-row">
+                    <span class="left">Ilustrasi</span>
+                    <span class="right">2026</span>
+                </div>
+                <div class="img-green" onclick="openDetail('des1')" data-category="Ilustrasi">
+                    <img src="image/digital painting ttd.png">
+                    <div class="overlay">
+                        <p>Lihat Detail</p>
+                    </div>
+                </div>
+                <h4>Photoshop</h4>
+            </div>
+            <div class="card">
+                <h3>MANIPULASI FOTO</h3>
+                <div class="title-row">
+                    <span class="left">Desain Grafis</span>
+                    <span class="right">2026</span>
+                </div>
+                <div class="img-green" onclick="openDetail('des2')" data-category="Desain Grafis">
+                    <img src="image/manipulasifoto.jpg">
+                    <div class="overlay">
+                        <p>Lihat Detail</p>
+                    </div>
+                </div>
+                <h4>Photoshop</h4>
+            </div>
+            <div class="card">
+                <h3>STEALER - SH [CAM]</h3>
+                <div class="title-row">
+                    <span class="left">Ilustrasi</span>
+                    <span class="right">2026</span>
+                </div>
+                <div class="img-green" onclick="openDetail('des3')">
+                    <img src="image/stealer - sh [cam].png">
+                    <div class="overlay">
+                        <p>Lihat Detail</p>
+                    </div>
+                </div>
+                <h4>Ibis Paint X</h4>
+            </div>
+            <div class="card">
+                <h3>DESAIN COVER BUKU</h3>
+                <div class="title-row">
+                    <span class="left">Desain Grafis</span>
+                    <span class="right">2026</span>
+                </div>
+                <div class="img-green" onclick="openDetail('des4')">
+                    <img src="image/cover buku.png">
+                    <div class="overlay">
+                        <p>Lihat Detail</p>
+                    </div>
+                </div>
+                <h4>Photoshop</h4>
+            </div>
+            <div class="card">
+                <h3>STEALER - SH</h3>
+                <div class="title-row">
+                    <span class="left">Ilustrasi</span>
+                    <span class="right">2026</span>
+                </div>
+                <div class="img-green" onclick="openDetail('des5')">
+                    <img src="image/stealer - sh.png">
+                    <div class="overlay">
+                        <p>Lihat Detail</p>
+                    </div>
+                </div>
+                <h4>Ibis Paint X</h4>
+            </div>
+            <div class="card">
+                <h3>STEALER - [CAM DETECT]</h3>
+                <div class="title-row">
+                    <span class="left">Ilustrasi</span>
+                    <span class="right">2026</span>
+                </div>
+                <div class="img-green" onclick="openDetail('des6')">
+                    <img src="image/stealer - sh [cam detect] (1).png">
+                    <div class="overlay">
+                        <p>Lihat Detail</p>
+                    </div>
+                </div>
+                <h4>Ibis Paint X</h4>
+            </div>
+            <div class="card">
+                <h3>STEALER - [WANTED TS:V]</h3>
+                <div class="title-row">
+                    <span class="left">Ilustrasi</span>
+                    <span class="right">2026</span>
+                </div>
+                <div class="img-green" onclick="openDetail('des7')">
+                    <img src="image/stealer - sh [wanted tsv].png">
+                    <div class="overlay">
+                        <p>Lihat Detail</p>
+                    </div>
+                </div>
+                <h4>Ibis Paint X</h4>
+            </div>
+            <div class="card">
+                <h3>STEALER - [WANTED D:U]</h3>
+                <div class="title-row">
+                    <span class="left">Ilustrasi</span>
+                    <span class="right">2026</span>
+                </div>
+                <div class="img-green" onclick="openDetail('des8')">
+                    <img src="image/stealer - sh [wanted du].png">
+                    <div class="overlay">
+                        <p>Lihat Detail</p>
+                    </div>
+                </div>
+                <h4>Ibis Paint X</h4>
+            </div>
+
+            <div id="des1" class="detail-modal">
+                <div class="detail-content">
+                    <span class="close" onclick="closeDetail('des1')">&times;</span>
+
+                    <h3>SUNGHOON ENHYPEN - DESIRE:UNLEASH (ENGENE VER.)</h3>
+                    <img src="image/digital painting ttd.png" class="detail-img">
+                </div>
+            </div>
+            <div id="des2" class="detail-modal">
+                <div class="detail-content">
+                    <span class="close" onclick="closeDetail('des2')">&times;</span>
+
+                    <h3>SUNGHOON ENHYPEN - THE SIN:VANISH (STEALER)</h3>
+                    <img src="image/manipulasifoto.jpg" class="detail-img">
+                </div>
+            </div>
+            <div id="des3" class="detail-modal">
+                <div class="detail-content">
+                    <span class="close" onclick="closeDetail('des3')">&times;</span>
+
+                    <h3>STEALER (TS:V) - SUNGHOON FAN ART [CAM]</h3>
+                    <img src="image/stealer - sh [cam].png" class="detail-img">
+                </div>
+            </div>
+            <div id="des4" class="detail-modal">
+                <div class="detail-content">
+                    <span class="close" onclick="closeDetail('des4')">&times;</span>
+
+                    <h3>SECRET THAT I SHARE ONLY WITH YOU - SUNOO ENHYPEN (ROMANCE:UNTOLD)</h3>
+                    <img src="image/cover buku.png" class="detail-img">
+                </div>
+            </div>
+            <div id="des5" class="detail-modal">
+                <div class="detail-content">
+                    <span class="close" onclick="closeDetail('des5')">&times;</span>
+
+                    <h3>STEALER (TS:V) - SUNGHOON FAN ART</h3>
+                    <img src="image/stealer - sh.png" class="detail-img">
+                </div>
+            </div>
+            <div id="des6" class="detail-modal">
+                <div class="detail-content">
+                    <span class="close" onclick="closeDetail('des6')">&times;</span>
+
+                    <h3>STEALER (TS:V) - SUNGHOON FAN ART [CAM DETECT]</h3>
+                    <img src="image/stealer - sh [cam detect] (1).png" class="detail-img">
+                </div>
+            </div>
+            <div id="des7" class="detail-modal">
+                <div class="detail-content">
+                    <span class="close" onclick="closeDetail('des7')">&times;</span>
+
+                    <h3>STEALER (TS:V) - SUNGHOON FAN ART [WANTED TS:V]</h3>
+                    <img src="image/stealer - sh [wanted tsv].png" class="detail-img">
+                </div>
+            </div>
+            <div id="des8" class="detail-modal">
+                <div class="detail-content">
+                    <span class="close" onclick="closeDetail('des8')">&times;</span>
+
+                    <h3>STEALER (TS:V) - SUNGHOON FAN ART [WANTED D:U]</h3>
+                    <img src="image/stealer - sh [wanted du].png" class="detail-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="green-divider"></div> 
+    <footer>
+        <p>© 2026 <span>Annisa Anindya Rachma</span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
